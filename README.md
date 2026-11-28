@@ -18,21 +18,15 @@ Key Features
 
 Users can select a movie from the available list or enter a movie title manually. The system analyses the selected movie's genre information and recommends other movies with similar genre characteristics.
 
-![Movie_Based Recommendations](screenshots/movie_recommendations.png)
-
 2. Genre-Based Recommendations
 
 Users can select one or multiple genres according to their interests. The application filters the movie dataset and displays movies that match the selected categories.
-
-![Genre_Based Recommendation](screenshots/genre_recommendations.png)
 
 3. Franchise-Based Exploration
 
 CineMatch allows users to explore movies from popular franchises such as Marvel, DC, Harry Potter, Mission Impossible, Star Wars, and Transformers.
 
 This feature makes it easier for users to discover movies belonging to their favourite movie series and franchises.
-
-![Franchise_Based Exploration](screenshots/franchise_exploration.png)
 
 4. Interactive User Interface
 
