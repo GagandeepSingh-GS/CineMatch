@@ -25,9 +25,15 @@ Users can select a movie from the available list or enter a movie title manually
 
 Users can select one or multiple genres according to their interests. The application filters the movie dataset and displays movies that match the selected categories.
 
+![Genre images preview](https://github.com/GagandeepSingh-GS/CineMatch/blob/main/Genre%20images%2002.png)
+
+
 3. Franchise-Based Exploration
 
 CineMatch allows users to explore movies from popular franchises such as Marvel, DC, Harry Potter, Mission Impossible, Star Wars, and Transformers.
+
+![Franchises image preview](https://github.com/GagandeepSingh-GS/CineMatch/blob/main/Franchises%20image%2003.png)
+
 
 This feature makes it easier for users to discover movies belonging to their favourite movie series and franchises.
 
