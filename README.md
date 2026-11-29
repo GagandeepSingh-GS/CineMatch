@@ -18,6 +18,9 @@ Key Features
 
 Users can select a movie from the available list or enter a movie title manually. The system analyses the selected movie's genre information and recommends other movies with similar genre characteristics.
 
+![Movie Recommendations preview](https://github.com/GagandeepSingh-GS/CineMatch/blob/main/Movie%20Recommendations%20image%2001.png)
+
+
 2. Genre-Based Recommendations
 
 Users can select one or multiple genres according to their interests. The application filters the movie dataset and displays movies that match the selected categories.
